@@ -31,4 +31,4 @@ Exit codes: 0 completed, 1 collection or output error, 2 invalid arguments, 3 cr
 
 ## Limits
 
-Dashboard is a rolling text summary, not a full-screen TUI. Discovery lists loaded services, not every installed unit file. Resource limits come from systemd properties rather than direct cgroup traversal. Restart changes are counter deltas, not a complete crash-loop or rate model. Dependencies outside the collected inventory are not evaluated. Live systemd integration requires a Linux host running systemd; the development container does not provide it. Go 1.27 was not available for compilation here.
+Dashboard is a rolling text summary, not a full-screen TUI. Discovery lists loaded services, not every installed unit file. Resource limits come from systemd properties rather than direct cgroup traversal. Restart changes are counter deltas, not a complete crash-loop or rate model. Dependencies outside the collected inventory are not evaluated. Live systemd integration requires a Linux host running systemd; the development container does not provide it. Go 1.27 was available for compilation here.
