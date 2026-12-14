@@ -4,7 +4,7 @@ Read-only systemd service intelligence for Linux. GPLv3, standard library only.
 
 ## Build
 
-Target deployment: Go 1.27 on Fedora and RHEL-compatible distributions. The module declares Go 1.23 as the minimum compatible language version; tested with Go 1.23.2.
+Target deployment: Go 1.27 on Fedora and RHEL-compatible distributions. The module declares Go 1.23 as the minimum compatible language version; tested with Go 1.27.
 
 ```sh
 go test ./...
